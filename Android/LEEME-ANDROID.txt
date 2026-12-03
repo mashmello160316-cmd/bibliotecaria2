@@ -1,0 +1,23 @@
+CREAR EL APK DE LA BIBLIOTECARIA 2
+
+OPCION A - Android Studio (la mas sencilla)
+1. Instala Android Studio (gratis) y abre esta carpeta "Android".
+2. Espera a que termine la sincronizacion de Gradle.
+3. Menu Build > Build App Bundle(s) / APK(s) > Build APK(s).
+4. El APK queda listo con el nombre LaBibliotecaria2.apk dentro de esta misma carpeta "Android"
+   (tambien se llama asi al descargarlo de GitHub). Pasalo al celular (queda en la carpeta Descargas) e instalalo
+   (activa "instalar apps de origen desconocido" cuando el telefono lo pida).
+
+OPCION B - Sin instalar nada (GitHub)
+1. Crea un repositorio gratis en github.com y sube TODO el contenido de esta carpeta del proyecto
+   (la carpeta ".github" tiene que ir incluida, y "Android" en la raiz del repositorio).
+2. Ve a la pestana Actions > "Crear APK" > Run workflow.
+3. Al terminar, descarga el APK desde "Artifacts".
+
+CONTROLES EN EL CELULAR
+- Desliza con el dedo en la mitad izquierda: te mueves (el joystick aparece donde pones el dedo).
+- Desliza en la mitad derecha: giras la camara.
+- Toca la mitad derecha: golpeas. Si dejas el dedo apretado sin moverlo, sigues golpeando.
+- Boton "atras" del telefono: pausa.
+
+Para actualizar el juego en el APK: reemplaza app/src/main/assets/index.html por el nuevo y vuelve a compilar.
