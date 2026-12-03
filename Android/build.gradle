@@ -1,1 +1,17 @@
-plugins { id 'com.android.application' version '8.5.2' apply false }
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.bibliotecaria.dos'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.bibliotecaria.dos'
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName '2.0'
+    }
+    buildTypes { release { minifyEnabled false } }
+    applicationVariants.all { variant ->
+        variant.outputs.all { outputFileName = 'LaBibliotecaria2.apk' }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
